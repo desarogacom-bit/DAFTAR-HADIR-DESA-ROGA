@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daftar Hadir Desa</title>
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <h1>Daftar Hadir Desa</h1>
+  <p>Aplikasi PWA daftar hadir sudah siap dipasang.</p>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js').then(()=>{
+        console.log('Service worker terdaftar');
+      });
+    }
+  </script>
+</body>
+</html>
